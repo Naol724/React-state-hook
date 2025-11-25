@@ -1,16 +1,129 @@
-# React + Vite
+# ⭐ React State & Hooks – Vite Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple example of how to use **React State**, **useState() hook**, and basic component updates inside a **Vite + React** setup.
 
-Currently, two official plugins are available:
+It shows how data changes inside a component and how React automatically re-renders the UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* Built with **Vite + React**
+* Uses **useState() hook**
+* Simple and clean component structure
+* Fast development environment
+* Hot Module Reloading (HMR)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Getting Started (Installation)
 
-## Expanding the ESLint configuration
+Follow these steps to run the project on your computer.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### **1. Install Node.js**
+
+If you don't have Node installed, download it here:
+[https://nodejs.org](https://nodejs.org)
+
+---
+
+### **2. Create a new Vite + React project**
+
+```bash
+npm create vite@latest react-state-hook --template react
+```
+
+---
+
+### **3. Go into the project**
+
+```bash
+cd react-state-hook
+```
+
+---
+
+### **4. Install dependencies**
+
+```bash
+npm install
+```
+
+---
+
+### **5. Start development server**
+
+```bash
+npm run dev
+```
+
+Your app will run at:
+
+```
+http://localhost:5173/
+```
+
+---
+
+## ⚛️ Example: useState Hook
+
+Here is a simple example of how React state works inside your App.jsx:
+
+```jsx
+import { useState } from "react";
+
+function App() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div style={{ textAlign: "center", marginTop: "50px" }}>
+      <h1>React State Hook Example</h1>
+
+      <p>Count: {count}</p>
+
+      <button onClick={() => setCount(count + 1)}>
+        Increase
+      </button>
+    </div>
+  );
+}
+
+export default App;
+```
+---
+
+## 📤 How to Push to GitHub
+
+### **1. Initialize Git**
+
+```bash
+git init
+```
+
+### **2. Add all files**
+
+```bash
+git add .
+```
+
+### **3. Commit**
+
+```bash
+git commit -m "Initial React state hook project"
+```
+
+### **4. Add GitHub remote**
+
+```bash
+git remote add origin https://github.com/Naol724/react-state-hook.git
+```
+
+### **5. Push to GitHub**
+
+```bash
+git push -u origin main
+```
+
+---
+
+## 📝 License
+
+This project is created by **Naol Gonfa** for learning and practicing React hooks.
+
+---
